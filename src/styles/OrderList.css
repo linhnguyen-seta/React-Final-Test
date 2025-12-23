@@ -1,0 +1,116 @@
+.order-page {
+  padding: 24px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== TITLE ===== */
+.order-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: #111827;
+}
+
+.order-total {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* ===== TABLE ===== */
+.order-table {
+  width: 100%;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: none !important;
+  background: white !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  font-size: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+.order-table th,
+.order-table td {
+  border: none !important;
+}
+
+/* Header – NO background */
+.order-table thead th {
+  padding: 12px 14px !important;
+  font-weight: 600 !important;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+/* Body */
+.order-table tbody td {
+  padding: 12px 14px !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  vertical-align: middle;
+}
+
+.order-table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* NO hover background */
+.order-table tbody tr:hover {
+  background: none !important;
+}
+
+/* ===== LINKS ===== */
+.order-table a {
+  color: #2563eb !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.order-table a:hover {
+  text-decoration: underline;
+}
+
+/* ===== ACTION BUTTON ===== */
+.order-table td.actions {
+  white-space: nowrap;
+}
+
+.order-table td.actions button {
+  background: #e5e7eb !important;
+  border: none !important;
+  padding: 6px 12px !important;
+  border-radius: 8px !important;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.order-table td.actions button:hover {
+  background: #d1d5db !important;
+}
+
+/* ===== STATUS (TEXT ONLY) ===== */
+.status {
+  font-size: 13px;
+  font-weight: 600;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  line-height: normal;
+}
+
+.status.pending {
+  color: #d97706;
+}
+
+.status.completed {
+  color: #16a34a;
+}
+
+.status.processing {
+  color: #2563eb;
+}
+.order-table td {
+  text-align: center;
+}

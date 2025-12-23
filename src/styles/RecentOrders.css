@@ -1,0 +1,81 @@
+.recent-orders {
+  width: 100%;
+}
+
+.recent-orders-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+/* ===== TABLE ===== */
+.recent-orders-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  font-size: 14px;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.recent-orders-table th,
+.recent-orders-table td {
+  border: none;
+}
+
+/* Header */
+.recent-orders-table thead th {
+  padding: 10px 12px;
+  font-weight: 600;
+  text-align: left;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Body */
+.recent-orders-table tbody td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.recent-orders-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Hover */
+.recent-orders-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Alignment helpers */
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+/* ===== STATUS TEXT ONLY ===== */
+.status {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.pending {
+  color: #d97706;
+}
+
+.status.completed {
+  color: #16a34a;
+}
+
+.status.processing {
+  color: #2563eb;
+}

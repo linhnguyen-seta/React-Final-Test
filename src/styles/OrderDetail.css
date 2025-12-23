@@ -1,0 +1,163 @@
+.order-detail-page {
+  padding: 24px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.order-detail-loading {
+  padding: 24px;
+}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+}
+
+/* ===== TITLE ===== */
+.order-detail-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+/* ===== META ===== */
+.order-meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Status text only */
+.status {
+  font-weight: 600;
+}
+
+.status.pending {
+  color: #d97706;
+}
+
+.status.completed {
+  color: #16a34a;
+}
+
+.status.processing {
+  color: #2563eb;
+}
+
+/* ===== CARD ===== */
+.order-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* ===== SECTIONS ===== */
+.order-section {
+  margin-bottom: 32px;
+}
+
+.order-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+/* ===== ITEMS TABLE ===== */
+.order-item-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+}
+
+.order-item-table th {
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.order-item-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.order-item-table tr:last-child td {
+  border-bottom: none;
+}
+
+.order-item-table img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+/* ===== SUMMARY ===== */
+.order-summary {
+  max-width: 360px;
+  margin-left: auto;
+  font-size: 14px;
+}
+
+.order-summary > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.order-summary .total {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* ===== ACTION ===== */
+.order-actions {
+  margin-top: 24px;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+}

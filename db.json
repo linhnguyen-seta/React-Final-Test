@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24 Ultra",
+      "description": "Samsung premium phone with S-Pen and 200MP camera",
+      "price": 1099,
+      "stock": 8,
+      "status": "Active",
+      "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=400"
+    },
+    {
+      "id": "3",
+      "name": "MacBook Pro 14\" M3",
+      "description": "Apple MacBook Pro powered by M3 chip for professionals",
+      "price": 1999,
+      "stock": 12,
+      "status": "Active",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+    },
+    {
+      "id": "4",
+      "name": "Dell XPS 13",
+      "description": "Compact and powerful ultrabook for everyday work",
+      "price": 1299,
+      "stock": 3,
+      "status": "Inactive",
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400"
+    },
+    {
+      "id": "5",
+      "name": "Sony WH-1000XM5",
+      "description": "Industry-leading noise cancelling wireless headphones",
+      "price": 399,
+      "stock": 60,
+      "status": "Active",
+      "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1001",
+      "customerName": "John Doe",
+      "email": "john@example.com",
+      "date": "2024-06-01T10:30:00",
+      "status": "Pending",
+      "items": [
+        {
+          "productId": 1,
+          "productName": "iPhone 15 Pro",
+          "price": 1199,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1695048133142-1a20484b1d03?w=200"
+        }
+      ],
+      "shippingFee": 20
+    },
+    {
+      "id": "1002",
+      "customerName": "Jane Smith",
+      "email": "jane@example.com",
+      "date": "2024-06-02T14:00:00",
+      "status": "Completed",
+      "items": [
+        {
+          "productId": 2,
+          "productName": "Samsung Galaxy S24 Ultra",
+          "price": 1099,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=200"
+        }
+      ],
+      "shippingFee": 15
+    },
+    {
+      "id": "1003",
+      "customerName": "Alex Nguyen",
+      "email": "alex.nguyen@gmail.com",
+      "date": "2024-06-03T09:15:00",
+      "status": "Processing",
+      "items": [
+        {
+          "productId": 5,
+          "productName": "Sony WH-1000XM5",
+          "price": 399,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=200"
+        }
+      ],
+      "shippingFee": 10
+    }
+  ]
+}
